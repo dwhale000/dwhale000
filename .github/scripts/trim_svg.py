@@ -24,12 +24,6 @@ def strip_balanced_group(content: str, opening_tag: str) -> str:
     raise ValueError(f"unbalanced <g> starting at tag {opening_tag!r}")
 
 
-def strip_literal(content: str, literal: str) -> str:
-    if literal not in content:
-        raise ValueError(f"expected literal not found: {literal[:80]!r}...")
-    return content.replace(literal, "", 1)
-
-
 def main(path: str) -> None:
     with open(path, encoding="utf-8") as f:
         svg = f.read()
@@ -65,6 +59,12 @@ def main(path: str) -> None:
         svg,
         count=1,
     )
+
+    # Clarify the count label: it's contributions in the last year, not
+    # all-time, since the upstream action only ever queries one year back.
+    if ">contributions<" not in svg:
+        raise ValueError("expected literal not found: '>contributions<'")
+    svg = svg.replace(">contributions<", ">contributions this year<", 1)
 
     with open(path, "w", encoding="utf-8") as f:
         f.write(svg)
