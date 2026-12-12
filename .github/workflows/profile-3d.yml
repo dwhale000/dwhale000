@@ -20,6 +20,9 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: .github/profile-3d-settings.json
 
+      - name: Trim radar/pie/stats chrome from the generated SVG
+        run: python3 .github/scripts/trim_svg.py profile-3d-contrib/profile-mono.svg
+
       - name: Commit & Push
         run: |
           git config user.name github-actions
