@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-mono.svg",
+  "backgroundColor": "#000000",
+  "foregroundColor": "#ffffff",
+  "strongColor": "#ffffff",
+  "weakColor": "#454c56",
+  "radarColor": "#ffffff",
+  "growingAnimation": true,
+  "contribColors": [
+    "#161b22",
+    "#454c56",
+    "#6e7681",
+    "#b1bac4",
+    "#ffffff"
+  ]
+}

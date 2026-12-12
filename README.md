@@ -4,6 +4,6 @@
 
 I like shipping things
 
-<img src="https://raw.githubusercontent.com/dwhale000/dwhale000/output/github-contribution-grid-snake-mono.svg" width="800" alt="Snake animation" />
+<img src="https://raw.githubusercontent.com/dwhale000/dwhale000/main/profile-3d-contrib/profile-mono.svg" width="800" alt="3D contribution graph" />
 
 </div>
